@@ -53,6 +53,13 @@
         rating: 4
       },
     }
+  },
+  ui: {
+    loading: true/false
+  }
+  errors: {
+     login: incorrect username or password,
+     review: body can't be blank
   }
 }
 

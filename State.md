@@ -16,90 +16,42 @@
     businesses: {
       1: {
         id: 1,
+        user_id: 2
         name: "Best Bar",
         address: "523 abc st",
         city: "Scranton",
         state: "PA",
         zipcode: 18503,
-        description: "Michael Scott's favorite place on Friday night",
         phoneNumber: "(510)123-8523",
-        priceRange: "$$"
+        website: 'bestbar.io'
       },
       2: {
         id: 2,
-        name: "Cor Bar & Restaurant",
-        address: "463 Madison St",
-        city: "Wilkes Barre",
-        state:  "PA",
+        user_id: 1
+        name: "Fusion Restaurant",
+        address: "463 clement St",
+        city: "Richmond",
+        state:  "CA",
         zipcode: 18705,
-        category: "Italian",
-        subCategory: "Seafood",
-        description: "Michael Scott's favorite place on Saturday night",
-        businessHour: "4:00 pm - 10:00 pm",
-        latitude:,
-        longitude:,
         phoneNumber: "(570)270-3818",
-        parking: "Yes",
-        Delivery: "No",
-        reservation: "Yes",
-        priceRange: "$$"
-      },
-      3: {
-        id: 3,
-        name: "The Garden A Mediterranean Restaurant",
-        address: "116 N Washington Ave",
-        city: "Scranton",
-        state: "PA",
-        zipcode: 18503,
-        category: "Lebanese",
-        subCategory: "Mediterranean",
-        description: "Dwight hates this place",
-        businessHour: "11:00 am - 9:00 pm",
-        latitude:
-        longitude:
-        phoneNumber: "(570)299-1723",
-        parking: "Yes",
-        Delivery: "No",
-        reservation: "Yes",
-        priceRange: "$$$"
+        website: ""
       },
     },
     reviews: {
       1: {
         id: 1,
-        authorId: 1,
-        businessId: 1,
-        body: "I come here every friday night and this is where I host the Dundies every year."
-        rating: 4.5
+        user_id: 1,
+        business_id: 1,
+        body: "it's a good place."
+        rating: 5
       },
       2: {
         id: 2,
-        authorId: 1,
-        businessId: 2,
-        body: "I liked this place until a waiter (HIS NAME IS JIM) stole my joke"
-        rating: 2.0
+        user_id: 2,
+        business_id: 2,
+        body: "I like it very much"
+        rating: 4
       },
-      3: {
-        id: 3
-        authorId: 2
-        businessId: 1
-        body: "I only come to this place with Michael. And I give a 4 star because of Michael."
-        rating: 4.0
-      },
-      4: {
-        id: 4,
-        authorId: 2,
-        businessId: 2,
-        body: "Worst restaurant in town. Their hotdog is the worst."
-        rating: 1.0
-      },
-      5: {
-        id: 5,
-        authorId: 2
-        businessId: 3
-        body: "Not bad. I wish they could use ingrediants from the Schrute Farm."
-        rating: 3.0
-      }
     }
   }
 }

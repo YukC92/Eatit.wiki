@@ -4,39 +4,25 @@
     users: {
       1: {
         id: 1,
-        fname: "Michael",
-        lname: "Scott",
-        email: "michaelscott@dundermifflin.com",
-        zipcode: 18510,
-        reviewIds: [1, 2]
+        username: "mikehan"
+        email: "mikehan@gogglemail.com",
       },
       2: {
         id: 2,
-        fname: "Dwight",
-        lname: "Schrute",
-        email: "dwightkschrute@dundermifflin.com",
-        zipcode: 18510,
-        reviewIds: [1, 2, 3]
+        username: "dwighthoward"
+        email: "dwighth@example.com",
       }
     },
     businesses: {
       1: {
         id: 1,
-        name: "Backyard Ale House",
-        address: "523 Linden St",
+        name: "Best Bar",
+        address: "523 abc st",
         city: "Scranton",
         state: "PA",
         zipcode: 18503,
-        category: "Bars",
-        subCategory: "American",
         description: "Michael Scott's favorite place on Friday night",
-        businessHour: "11:00 am - 2:00 am",
-        latitude:,
-        longitude:,
-        phoneNumber: "(570)955-0192",
-        parking: "Yes",
-        Delivery: "Yes",
-        reservation: "No",
+        phoneNumber: "(510)123-8523",
         priceRange: "$$"
       },
       2: {

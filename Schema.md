@@ -27,7 +27,7 @@
 |`address`     |    string   |   not null                 |
 |`city`        |    string   |   not null                 |
 |`state`       |    string   |   not null                 |
-|`phone number`|    string   |   not null                 |
+|`phone_number`|    string   |   not null                 |
 |`website`     |    string   |                            |
 |`zipcode`     |   integer   |   not null                 |
 |`created_at`  |   datetime  |   not null                 |
